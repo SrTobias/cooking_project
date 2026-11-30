@@ -1,6 +1,6 @@
 {
   "_comment": "Preços médios aproximados (EUR) em supermercados portugueses. Usado apenas para estimativas. unidade: kg | l | unidade",
-  "_updated_at": "2026-11-23",
+  "_updated_at": "2026-11-30",
   "batata palha": {
     "preco": 2.5,
     "unidade": "kg"
@@ -22,7 +22,7 @@
     "unidade": "kg"
   },
   "alho frances": {
-    "preco": 1.5,
+    "preco": 2.0,
     "unidade": "kg"
   },
   "alho": {
@@ -38,7 +38,7 @@
     "unidade": "l"
   },
   "salsa": {
-    "preco": 1.0,
+    "preco": 1.5,
     "unidade": "kg"
   },
   "coentros": {
@@ -90,7 +90,7 @@
     "unidade": "kg"
   },
   "linguica": {
-    "preco": 9.0,
+    "preco": 8.0,
     "unidade": "kg"
   },
   "fiambre": {
@@ -174,11 +174,11 @@
     "unidade": "kg"
   },
   "louro": {
-    "preco": 2.0,
+    "preco": 1.5,
     "unidade": "kg"
   },
   "alecrim": {
-    "preco": 3.0,
+    "preco": 2.0,
     "unidade": "kg"
   },
   "esparguete": {
@@ -198,7 +198,7 @@
     "unidade": "kg"
   },
   "cogumelos": {
-    "preco": 5.0,
+    "preco": 3.0,
     "unidade": "kg"
   },
   "caldo de legumes": {
@@ -242,19 +242,19 @@
     "unidade": "kg"
   },
   "farinha": {
-    "preco": 0.8,
+    "preco": 1.0,
     "unidade": "kg"
   },
   "chocolate negro": {
-    "preco": 5.0,
+    "preco": 3.0,
     "unidade": "kg"
   },
   "chocolate": {
-    "preco": 4.0,
+    "preco": 2.5,
     "unidade": "kg"
   },
   "essencia de vanilha": {
-    "preco": 10.0,
+    "preco": 5.0,
     "unidade": "l"
   }
 }

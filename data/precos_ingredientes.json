@@ -1,6 +1,6 @@
 {
   "_comment": "Preços médios aproximados (EUR) em supermercados portugueses. Usado apenas para estimativas. unidade: kg | l | unidade",
-  "_updated_at": "2026-12-07",
+  "_updated_at": "2026-12-15",
   "batata palha": {
     "preco": 2.5,
     "unidade": "kg"
@@ -22,7 +22,7 @@
     "unidade": "kg"
   },
   "alho frances": {
-    "preco": 1.5,
+    "preco": 2.0,
     "unidade": "kg"
   },
   "alho": {
@@ -30,11 +30,11 @@
     "unidade": "kg"
   },
   "azeite": {
-    "preco": 6.0,
+    "preco": 5.0,
     "unidade": "l"
   },
   "oleo": {
-    "preco": 2.5,
+    "preco": 1.5,
     "unidade": "l"
   },
   "salsa": {
@@ -54,7 +54,7 @@
     "unidade": "kg"
   },
   "pimenta": {
-    "preco": 3.0,
+    "preco": 3.5,
     "unidade": "kg"
   },
   "couve": {
@@ -110,7 +110,7 @@
     "unidade": "kg"
   },
   "molho de cerveja": {
-    "preco": 2.0,
+    "preco": 2.5,
     "unidade": "l"
   },
   "pato": {
@@ -186,7 +186,7 @@
     "unidade": "kg"
   },
   "massa": {
-    "preco": 1.5,
+    "preco": 1.2,
     "unidade": "kg"
   },
   "tomate pelado": {
@@ -198,7 +198,7 @@
     "unidade": "kg"
   },
   "cogumelos": {
-    "preco": 5.0,
+    "preco": 4.0,
     "unidade": "kg"
   },
   "caldo de legumes": {
@@ -226,7 +226,7 @@
     "unidade": "l"
   },
   "noz moscada": {
-    "preco": 3.0,
+    "preco": 4.0,
     "unidade": "kg"
   },
   "colorau": {
@@ -242,7 +242,7 @@
     "unidade": "kg"
   },
   "farinha": {
-    "preco": 1.0,
+    "preco": 0.8,
     "unidade": "kg"
   },
   "chocolate negro": {
@@ -254,7 +254,7 @@
     "unidade": "kg"
   },
   "essencia de vanilha": {
-    "preco": 5.0,
-    "unidade": "l"
+    "preco": 3.5,
+    "unidade": "unidade"
   }
 }
